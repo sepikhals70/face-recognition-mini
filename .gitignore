@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Project data (private / large)
+data/whitelist.npz
+*.npz
+*.mp4
+*.avi
+*.jpg
+*.png
+models/
+~/.insightface/
+
+# OS
+.DS_Store
+Thumbs.db
