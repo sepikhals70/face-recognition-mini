@@ -17,7 +17,7 @@ def similarity(a, b):
     # both are normalized, so dot product = cosine similarity
     return float(np.dot(a, b))
 
-cap = cv2.VideoCapture(r"C:\Users\s.eskandari.MEHRCOMTECH\Downloads\IMG_2014.mp4")
+cap = cv2.VideoCapture("video_path.mp4")
 
 while True:
     ok, frame = cap.read()
