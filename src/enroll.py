@@ -7,7 +7,7 @@ app = FaceAnalysis(name="buffalo_l")        # load face detection + recognition 
 app.prepare(ctx_id=-1, det_size=(640, 640)) # run on CPU, look for faces in 640x640 image
 
 # ---------- 2. OPEN THE VIDEO FILE ----------
-cap = cv2.VideoCapture(r"C:\Users\s.eskandari.MEHRCOMTECH\Downloads\IMG_2013.mp4")      # open the mp4 file instead of webcam
+cap = cv2.VideoCapture("video_path.mp4")      # open the mp4 file instead of webcam
 embeddings = []                             # empty list to store fingerprints
 NAME = input("Type your name: ")            # ask user for name (used as key later)
 
